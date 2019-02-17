@@ -57,7 +57,7 @@ v2ray 后端 kcp、tcp、ws 都是多用户共用一个端口。
 
 支持 kcp、ws、tls 由镜像 Caddy 提供。
 
-[面板配置说明 主要是这个](https://github.com/NimaQu/ss-panel-v3-mod_Uim/wiki/v2ray-%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+[面板配置说明 主要是这个](https://github.com/gzy403999903/qianduanjiaoben/wiki/v2ray-%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
 `没有CDN的域名或者ip;端口（外部链接的);AlterId;协议层;;额外参数(path=/v2ray|host=xxxx.win|inside_port=10550这个端口内部监听))
 
